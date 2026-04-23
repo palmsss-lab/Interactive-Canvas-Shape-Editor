@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Canvas Shape Editor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== PROFILE HEADER ===== -->
+  <header class="profile-header">
+    <table class="profile-table">
+      <tr>
+        <td><strong>Complete Name:</strong></td>
+        <td>John Marc Palma</td>
+      </tr>
+      <tr>
+        <td><strong>Sex:</strong></td>
+        <td>Male</td>
+      </tr>
+      <tr>
+        <td><strong>Address:</strong></td>
+        <td>Mabini St. Goa Camarines Sur</td>
+      </tr>
+      <tr>
+        <td><strong>Course, Year &amp; Section:</strong></td>
+        <td>BS Information Technology, 2nd Year – BSIT-2D</td>
+      </tr>
+      <tr>
+        <td><strong>Name of School:</strong></td>
+        <td>Partido State University</td>
+      </tr>
+      <tr>
+        <td><strong>Semester &amp; Academic Year:</strong></td>
+        <td>2nd Semester, A.Y. 2025–2026</td>
+      </tr>
+      <tr>
+        <td><strong>Subject Code &amp; Title:</strong></td>
+        <td>PF2-Event Driven Programming</td>
+      </tr>
+      <tr>
+        <td><strong>Subject Instructor:</strong></td>
+        <td>Mr. Arjay F. Abio</td>
+      </tr>
+    </table>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main>
+    <h1>Interactive Canvas Shape Editor</h1>
+
+    <!-- Instructions panel -->
+    <div class="instructions">
+      <strong>How to use:</strong>
+      <ul>
+        <li>Click on empty space — add a circle</li>
+        <li>Click on a circle — select it (turns red)</li>
+        <li>Drag a selected circle — move it</li>
+        <li>Scroll on a selected circle — resize it</li>
+        <li>Backspace key — remove selected circle</li>
+      </ul>
+    </div>
+
+    <!-- Canvas -->
+    <div class="canvas-wrapper">
+      <canvas id="shapeCanvas" width="800" height="500"></canvas>
+    </div>
+
+    <p class="status" id="statusBar">Click on the canvas to add a circle.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

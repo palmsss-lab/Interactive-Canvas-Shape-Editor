@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #eef2f7;
+  padding: 24px 16px 40px;
+  color: #333;
+}
+
+/* Profile Header */
+.profile-header {
+  background: #1e3a5f;
+  color: #fff;
+  padding: 18px 24px;
+  margin-bottom: 24px;
+  max-width: 860px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 8px;
+  border-left: 5px solid #f0a500;
+}
+
+.profile-table td {
+  padding: 4px 14px 4px 0;
+  font-size: 0.88rem;
+  vertical-align: top;
+}
+
+.profile-table td:first-child {
+  font-weight: 600;
+  width: 230px;
+  opacity: 0.8;
+}
+
+/* Main */
+main {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 1.4rem;
+  margin-bottom: 14px;
+  text-align: center;
+  color: #1e3a5f;
+  letter-spacing: 0.4px;
+}
+
+/* Instructions */
+.instructions {
+  font-size: 0.85rem;
+  margin-bottom: 14px;
+  background: #fff;
+  border: 1px solid #d0d8e4;
+  border-left: 4px solid #1e3a5f;
+  border-radius: 6px;
+  padding: 12px 18px;
+  color: #444;
+}
+
+.instructions ul {
+  list-style: disc;
+  padding-left: 18px;
+  margin-top: 6px;
+}
+
+.instructions li {
+  margin: 3px 0;
+}
+
+/* Canvas */
+.canvas-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+#shapeCanvas {
+  background: #fff;
+  border: 2px solid #b0bec5;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  display: block;
+  cursor: crosshair;
+}
+
+/* Status */
+.status {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: #555;
+  font-style: italic;
+}
